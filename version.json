@@ -1,8 +1,8 @@
 {
- "code": 22,
- "version": "8.5",
+ "code": 23,
+ "version": "8.6",
  "taille": 38215279,
- "sha256": "0b8191b21ddb55df99698495cbdd50b676d7ce11b7671133ba954094f9021466",
- "fr": "L'application propose maintenant elle-même ses nouvelles versions.",
- "en": "The app now offers its own new versions."
+ "sha256": "ccc3842ca0b76d3a0c40a096ca43fde22a4999a0a06953b44f2d12e3f9c8d389",
+ "fr": "Version d'essai : rien ne change, elle sert à vérifier la mise à jour.",
+ "en": "Test version: nothing changes, it only checks that updating works."
 }
