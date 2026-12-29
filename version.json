@@ -1,8 +1,8 @@
 {
- "code": 25,
- "version": "8.8",
- "taille": 38367165,
- "sha256": "d87d51d72e9a4c565bd59a61833bf312f4e95fc62aa552a07cd1b0156223caaa",
- "fr": "Quatre leçons (8, 12, 40 et 125) ont une infographie à enregistrer en image. La version s'affiche à l'ouverture.",
- "en": "Four lessons (8, 12, 40 and 125) have an infographic to save as an image. The version is shown at launch."
+ "code": 26,
+ "version": "8.9",
+ "taille": 38227567,
+ "sha256": "3bc7fc30bf4778c1b92b848e99d87f9674f9d4d8caf65f89ece99e93bf670012",
+ "fr": "Une infographie pour 35 leçons (1 à 33, 40 et 125). Chacune se télécharge à la première ouverture, puis s'ouvre sans connexion. Réglages permet de toutes les télécharger.",
+ "en": "An infographic for 35 lessons (1 to 33, 40 and 125). Each one is downloaded the first time you open it, then opens without a connection. You can download them all from Settings."
 }
