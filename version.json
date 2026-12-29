@@ -1,8 +1,8 @@
 {
- "code": 26,
- "version": "8.9",
- "taille": 38227567,
- "sha256": "3bc7fc30bf4778c1b92b848e99d87f9674f9d4d8caf65f89ece99e93bf670012",
- "fr": "Une infographie pour 35 leçons (1 à 33, 40 et 125). Chacune se télécharge à la première ouverture, puis s'ouvre sans connexion. Réglages permet de toutes les télécharger.",
- "en": "An infographic for 35 lessons (1 to 33, 40 and 125). Each one is downloaded the first time you open it, then opens without a connection. You can download them all from Settings."
+ "code": 27,
+ "version": "8.10",
+ "taille": 38231663,
+ "sha256": "9c286f78dff40660ac62152d78fc79164b03ae93f8df9dc28101874aa0a6a0ba",
+ "fr": "Toutes les leçons et les fêtes ont maintenant leur infographie. En tête de celles des fêtes, le pinyin n'est plus coupé.",
+ "en": "Every lesson and festival now has its infographic. The pinyin at the top of the festival ones is no longer cut off."
 }
